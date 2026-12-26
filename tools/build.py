@@ -137,7 +137,7 @@ def build_publications(pubs, projects):
 # -------------------------------------------------------------------- projects
 def figure_html(f):
     credit = f' <span class="credit">{esc(f["credit"])}</span>' if f.get("credit") else ""
-    return (f'<figure class="fig"><img src="{html.escape(f["file"])}" alt="{html.escape(f.get("alt") or f["caption"])}" loading="lazy">'
+    return (f'<figure class="fig"><a class="zoom" href="{html.escape(f["file"])}" title="Open full size"><img src="{html.escape(f["file"])}" alt="{html.escape(f.get("alt") or f["caption"])}" loading="lazy"></a>'
             f'<figcaption>{esc(f["caption"])}{credit}</figcaption></figure>')
 
 
@@ -150,7 +150,7 @@ def build_projects(pubs, projects):
         out.append(f'\n  <section class="project" id="{pr["id"]}">\n    <h2>{esc(pr["title"])}</h2>')
         out.append('    <ul class="tags">' + "".join(f"<li>{esc(t)}</li>" for t in pr["tags"]) + "</ul>")
         if pr.get("figures"):
-            out.append('    <div class="figs">' + "".join(figure_html(f) for f in pr["figures"]) + "</div>")
+            out.append('    <div class="figs figs-n%d">' % min(len(pr["figures"]), 4) + "".join(figure_html(f) for f in pr["figures"]) + "</div>")
         out.append("    " + "\n    ".join(f"<p>{esc(s)}</p>" for s in pr["summary"]))
         if pr.get("code"):
             out.append('    <p class="code-links">' + " ".join(

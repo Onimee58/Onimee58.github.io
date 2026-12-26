@@ -13,7 +13,32 @@
    "Stress raises the risk of cognitive decline and lowers quality of life in older adults. This project builds models that detect stress from wearable sensor data, using salivary cortisol collected under a standardized stress protocol as the biomarker.",
    "The work moves from context-aware classical machine learning and RNN/LSTM models for time-series prediction to quantum hybrid support vector machines that treat stress detection as an anomaly detection problem."
   ],
-  "figures": [],
+  "figures": [
+   {
+    "file": "images/projects/stress-cnn-framework.webp",
+    "caption": "Context-aware stress detection framework: Empatica E4 signals and cortisol-based ground truth feed a 1-D CNN feature encoder.",
+    "alt": "Context-aware stress detection framework: Empatica E4 signals and cortisol-based ground truth feed a 1-D CNN feature encoder.",
+    "credit": "Source: Information, 2024 (CC BY)"
+   },
+   {
+    "file": "images/projects/stress-rnn-lstm.webp",
+    "caption": "RNN and LSTM time-series model that predicts stress levels from EDA, BVP and skin-temperature signals.",
+    "alt": "RNN and LSTM time-series model that predicts stress levels from EDA, BVP and skin-temperature signals.",
+    "credit": "Source: ISVLSI 2024, © IEEE"
+   },
+   {
+    "file": "images/projects/stress-quantum-pipeline.webp",
+    "caption": "Quantum hybrid SVM pipeline: angle encoding, fidelity kernel and a one-class SVM separate baseline from stressed readings.",
+    "alt": "Quantum hybrid SVM pipeline: angle encoding, fidelity kernel and a one-class SVM separate baseline from stressed readings.",
+    "credit": "Source: ICCE 2025, © IEEE"
+   },
+   {
+    "file": "images/projects/stress-kernel-projection.webp",
+    "caption": "2D projection of the test kernel: classical kernel (left) versus quantum kernel (right), baseline versus anomaly (stress).",
+    "alt": "2D projection of the test kernel: classical kernel (left) versus quantum kernel (right), baseline versus anomaly (stress).",
+    "credit": "Source: ICCE 2025, © IEEE"
+   }
+  ],
   "code": [],
   "papers": [
    "information2024",
@@ -39,7 +64,26 @@
    "Facial expressions are the usual reference for emotion detection, but cameras raise privacy and practicality concerns, especially in hospitals and assisted living. This project asks how well emotions can be recognized from wearable physiological signals alone.",
    "It compares classical machine learning with hybrid quantum kernel models, and studies how those quantum models scale for stress and emotion detection."
   ],
-  "figures": [],
+  "figures": [
+   {
+    "file": "images/projects/emotion-qml-pipeline.webp",
+    "caption": "Emotion recognition pipeline: wearable signals are synchronized, filtered and normalized, then classified with a quantum kernel model.",
+    "alt": "Emotion recognition pipeline: wearable signals are synchronized, filtered and normalized, then classified with a quantum kernel model.",
+    "credit": "Source: ISVLSI 2025, © IEEE"
+   },
+   {
+    "file": "images/projects/emotion-edge-pipeline.webp",
+    "caption": "Privacy-preserving emotion detection from wearable signals, with facial-expression analysis used only to label the ground truth.",
+    "alt": "Privacy-preserving emotion detection from wearable signals, with facial-expression analysis used only to label the ground truth.",
+    "credit": "Source: GLSVLSI 2025, © ACM"
+   },
+   {
+    "file": "images/projects/emotion-encoding.webp",
+    "caption": "Feature-to-qubit encodings compared in the scalability study: two features per qubit (2:1) and one feature per qubit (1:1).",
+    "alt": "Feature-to-qubit encodings compared in the scalability study: two features per qubit (2:1) and one feature per qubit (1:1).",
+    "credit": "Source: GLSVLSI 2026, © ACM"
+   }
+  ],
   "code": [],
   "papers": [
    "isvlsi2025",
@@ -61,7 +105,26 @@
   "summary": [
    "Wearable sensing for people living with Alzheimer's disease and related dementias, developed with clinical collaborators. The work covers remote biometric data collection in a rural randomized controlled trial with dementia dyads, stress responses during functional tasks, and quantum support vector machines for agitation detection."
   ],
-  "figures": [],
+  "figures": [
+   {
+    "file": "images/projects/dementia-smart-home.webp",
+    "caption": "Smart-home sensing setup in the TIHM dementia dataset: motion, door, sleep, heart-rate and other digital markers.",
+    "alt": "Smart-home sensing setup in the TIHM dementia dataset: motion, door, sleep, heart-rate and other digital markers.",
+    "credit": "Source: DCAS 2026, © IEEE"
+   },
+   {
+    "file": "images/projects/dementia-qsvm-pipeline.webp",
+    "caption": "QSVM pipeline for agitation detection: subject-independent split, quantum feature encoding, kernel circuit and SVM.",
+    "alt": "QSVM pipeline for agitation detection: subject-independent split, quantum feature encoding, kernel circuit and SVM.",
+    "credit": "Source: DCAS 2026, © IEEE"
+   },
+   {
+    "file": "images/projects/dementia-results.webp",
+    "caption": "Precision and recall of the QSVM against classical baselines on agitation detection.",
+    "alt": "Precision and recall of the QSVM against classical baselines on agitation detection.",
+    "credit": "Source: DCAS 2026, © IEEE"
+   }
+  ],
   "code": [],
   "papers": [
    "aaic2026",
@@ -86,7 +149,26 @@
    "Quantum kernel methods can separate normal from anomalous behavior in high-dimensional sensor data. This project applies quantum hybrid support vector machines to anomaly detection in cyber-physical and industrial control system datasets, and compares them with classical kernels.",
    "A second line of work tests how well quantum machine learning detects tampering with physiological data, covering both data poisoning and adversarial perturbation, and how that detection scales."
   ],
-  "figures": [],
+  "figures": [
+   {
+    "file": "images/projects/security-cps-pipeline.webp",
+    "caption": "Quantum-hybrid anomaly detection pipeline for cyber-physical systems: feature encoding, fidelity kernel and a one-class SVM.",
+    "alt": "Quantum-hybrid anomaly detection pipeline for cyber-physical systems: feature encoding, fidelity kernel and a one-class SVM.",
+    "credit": "Source: ISVLSI 2024, © IEEE"
+   },
+   {
+    "file": "images/projects/security-tampering.webp",
+    "caption": "Workflow for detecting tampered physiological data from a threat model with quantum kernels and a pretrained one-class SVM.",
+    "alt": "Workflow for detecting tampered physiological data from a threat model with quantum kernels and a pretrained one-class SVM.",
+    "credit": "Source: ISCAS 2025, © IEEE"
+   },
+   {
+    "file": "images/projects/security-label-flip.webp",
+    "caption": "Label-flipping attack model: an adversary poisons training labels in the cloud while the edge device receives clean test input.",
+    "alt": "Label-flipping attack model: an adversary poisons training labels in the cloud while the edge device receives clean test input.",
+    "credit": "Source: IGSC 2026, © ACM (CC BY 4.0)"
+   }
+  ],
   "code": [],
   "papers": [
    "isvlsi2024-cps",
@@ -107,7 +189,14 @@
   "summary": [
    "Hands-on education in quantum circuit design, optimization, quantum machine learning and security, together with QuantumScope, an educational desktop app for exploring quantum circuits."
   ],
-  "figures": [],
+  "figures": [
+   {
+    "file": "images/projects/education-pipeline.webp",
+    "caption": "Quantum workforce pipeline: from foundations and arithmetic circuits to noise-resilient, security-aware design and career paths.",
+    "alt": "Quantum workforce pipeline: from foundations and arithmetic circuits to noise-resilient, security-aware design and career paths.",
+    "credit": "Source: GLSVLSI 2026, © ACM"
+   }
+  ],
   "code": [
    {
     "label": "QuantumScope on GitHub",
@@ -131,7 +220,32 @@
   "summary": [
    "Earlier work applying deep learning and computer vision to practical problems: license plate and vehicle detection in difficult conditions, biomedical signal and image classification, remote sensing and energy systems, and other applications such as lip-state detection and exam cheating detection."
   ],
-  "figures": [],
+  "figures": [
+   {
+    "file": "images/projects/vision-blpnet.webp",
+    "caption": "BLPnet: vehicle detection, license plate detection, character segmentation and Bengali OCR in one cascaded pipeline.",
+    "alt": "BLPnet: vehicle detection, license plate detection, character segmentation and Bengali OCR in one cascaded pipeline.",
+    "credit": "Source: Array, 2022 (CC BY)"
+   },
+   {
+    "file": "images/projects/vision-solnet.webp",
+    "caption": "Clean and dusty solar panel images used to train SolNet.",
+    "alt": "Clean and dusty solar panel images used to train SolNet.",
+    "credit": "Source: Energies, 2023 (CC BY)"
+   },
+   {
+    "file": "images/projects/vision-dcensnet.webp",
+    "caption": "DCENSnet: an ensemble of three DCNNs with different dropout layers for skin lesion classification.",
+    "alt": "DCENSnet: an ensemble of three DCNNs with different dropout layers for skin lesion classification.",
+    "credit": "Source: Biomed. Signal Process. Control, 2024"
+   },
+   {
+    "file": "images/projects/vision-lulc.webp",
+    "caption": "Land use and land cover segmentation of satellite images with FastFCN.",
+    "alt": "Land use and land cover segmentation of satellite images with FastFCN.",
+    "credit": "Source: ICAICT 2020, © IEEE"
+   }
+  ],
   "code": [],
   "papers": [
    [
