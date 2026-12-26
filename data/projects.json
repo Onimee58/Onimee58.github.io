@@ -241,8 +241,8 @@
    },
    {
     "file": "images/projects/vision-lulc.webp",
-    "caption": "Land use and land cover segmentation of satellite images with FastFCN.",
-    "alt": "Land use and land cover segmentation of satellite images with FastFCN.",
+    "caption": "FastFCN land use and land cover segmentation: original test image, ground truth, FastFCN result and eCognition result.",
+    "alt": "FastFCN land use and land cover segmentation: original test image, ground truth, FastFCN result and eCognition result.",
     "credit": "Source: ICAICT 2020, © IEEE"
    }
   ],
