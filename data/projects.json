@@ -10,8 +10,8 @@
    "Quantum hybrid SVM"
   ],
   "summary": [
-   "Stress raises the risk of cognitive decline and lowers quality of life in older adults. This project builds models that detect stress from wearable sensor data, using salivary cortisol collected under a standardized stress protocol as the biomarker.",
-   "The work moves from context-aware classical machine learning and RNN/LSTM models for time-series prediction to quantum hybrid support vector machines that treat stress detection as an anomaly detection problem."
+   "Stress raises the risk of cognitive decline and lowers quality of life in older adults. This project detects stress from wearable sensor data (electrodermal activity, blood volume pulse, inter-beat interval and skin temperature) recorded from 40 older adults during the Trier Social Stress Test, with salivary cortisol as the ground truth.",
+   "The work moves from context-aware classical models to quantum ones. A context-aware random forest and a CNN-based feature model separate three stress levels, reaching up to 96.8% accuracy with context against 83.8% without it. RNN and LSTM models forecast stress up to 4.5 minutes ahead with 94% and 96% accuracy. Quantum hybrid support vector machines treat stress as an anomaly detection problem and show higher recall than classical methods. A review article surveys context-aware machine learning for stress detection."
   ],
   "figures": [
    {
@@ -61,8 +61,8 @@
    "Edge"
   ],
   "summary": [
-   "Facial expressions are the usual reference for emotion detection, but cameras raise privacy and practicality concerns, especially in hospitals and assisted living. This project asks how well emotions can be recognized from wearable physiological signals alone.",
-   "It compares classical machine learning with hybrid quantum kernel models, and studies how those quantum models scale for stress and emotion detection."
+   "Emotion recognition in older adults usually relies on facial expressions, but cameras raise privacy and practicality concerns in hospitals and assisted living. This project asks how well emotions can be recognized from wearable physiological signals alone (Empatica E4 and Shimmer3 GSR+), using facial expression analysis only to label the data.",
+   "Classical regression models predict emotion intensity with an R² of 0.78. A quantum kernel SVM outperforms classical classifiers in every emotion category, with F1 scores above 80% and up to 36% higher recall. A scalability study on HPC with NVIDIA CUDA-Q finds that encoding design matters more than simply adding qubits. A poster comparing facial expressions with wearable signals finds weak correlations, which motivates learned models."
   ],
   "figures": [
    {
@@ -103,7 +103,8 @@
    "Caregiver dyads"
   ],
   "summary": [
-   "Wearable sensing for people living with Alzheimer's disease and related dementias, developed with clinical collaborators. The work covers remote biometric data collection in a rural randomized controlled trial with dementia dyads, stress responses during functional tasks, and quantum support vector machines for agitation detection."
+   "Wearable sensing for people living with Alzheimer's disease and related dementias, developed with clinical collaborators. In a rural randomized controlled trial, remote biometric data collection with the Empatica E4 proved feasible among 16 dyads, and 14 of 16 participants with dementia wore the device for more than half of the allotted time.",
+   "Follow-up work uses caregiver labels to detect stress in community-dwelling adults with dementia, where an SVM reached 83.4% accuracy in a preliminary analysis of six participants. A quantum SVM for agitation detection on the TIHM smart-home dementia dataset achieves a weighted F1-score of 0.92 under subject-independent evaluation."
   ],
   "figures": [
    {
@@ -146,8 +147,8 @@
    "QSVM"
   ],
   "summary": [
-   "Quantum kernel methods can separate normal from anomalous behavior in high-dimensional sensor data. This project applies quantum hybrid support vector machines to anomaly detection in cyber-physical and industrial control system datasets, and compares them with classical kernels.",
-   "A second line of work tests how well quantum machine learning detects tampering with physiological data, covering both data poisoning and adversarial perturbation, and how that detection scales."
+   "Quantum kernel methods can separate normal from anomalous behavior in high-dimensional sensor data. This project applies quantum hybrid support vector machines to cyber-physical security. On the HAI dataset, an 8-qubit, 16-feature quantum kernel reaches an F1-score of 0.86 and 87% accuracy, 14% better than its classical counterpart. This work received the Best Paper Award at ISVLSI 2024.",
+   "A second line of work applies the same idea to physiological data tampering. Quantum models detect label-flipping attacks with 75% to 95% accuracy, but both quantum and classical models struggle with subtle adversarial perturbations. A scalability study shows that more qubits do not help uniformly: detection on resting ECG improves from 67.7% to 85.2% at 12 qubits, while detection on the EPHNOGRAM dataset drops to 55.4%."
   ],
   "figures": [
    {
@@ -178,16 +179,19 @@
  },
  {
   "id": "quantum-education",
-  "title": "Quantum Computing Education",
+  "title": "Education and Accessible Technology",
   "tags": [
    "Workforce development",
    "Hands-on learning",
    "QML",
    "Security",
-   "Education software"
+   "Education software",
+   "Exam integrity",
+   "Assistive communication"
   ],
   "summary": [
-   "Hands-on education in quantum circuit design, optimization, quantum machine learning and security, together with QuantumScope, an educational desktop app for exploring quantum circuits."
+   "Hands-on quantum computing education: a modular workshop framework that takes learners from Qiskit basics and noise-aware quantum arithmetic to adder analysis, a capstone on noise-resilient and security-aware 4-bit adders, and a bridge from classical to quantum machine learning. QuantumScope is an educational desktop app for exploring quantum circuits.",
+   "Two further applications of vision-based machine learning support learning and communication. One compares machine learning models that detect cheating in online examinations from head pose and eye gaze. The other uses two CNN models for lip-state detection, with accuracies of 95.3% (DLIB) and 94.4% (MediaPipe), to support non-verbal communication for speech- and hearing-impaired users."
   ],
   "figures": [
    {
@@ -204,7 +208,18 @@
    }
   ],
   "papers": [
-   "glsvlsi2026-workforce"
+   [
+    "glsvlsi2026-workforce",
+    "Quantum computing education"
+   ],
+   [
+    "iccit2022",
+    "Online exam integrity"
+   ],
+   [
+    "ic4ir2021",
+    "Assistive communication"
+   ]
   ]
  },
  {
@@ -218,7 +233,8 @@
    "Remote sensing"
   ],
   "summary": [
-   "Earlier work applying deep learning and computer vision to practical problems: license plate and vehicle detection in difficult conditions, biomedical signal and image classification, remote sensing and energy systems, and other applications such as lip-state detection and exam cheating detection."
+   "Earlier work applying deep learning and computer vision to practical problems. In transportation, a GAN-based model improves vehicle detection in extremely dark images by 10% to 50%, BLPnet recognizes Bengali license plate characters with 95% accuracy, and a YOLOv4 system detects Bangladeshi plates at 90.5% mAP.",
+   "In health, the DCENSnet ensemble reaches 99.5% accuracy on skin lesion classification, and ensemble and MLP models classify ECG signals and early breast cancer. In energy and remote sensing, SolNet detects dust on solar panels with 98.2% accuracy, KNN regression supports the placement of distributed generation, and FastFCN segments satellite images for land use classification."
   ],
   "figures": [
    {
@@ -283,14 +299,6 @@
    [
     "icaict2020",
     "Remote sensing, solar and power systems"
-   ],
-   [
-    "iccit2022",
-    "Other applications"
-   ],
-   [
-    "ic4ir2021",
-    "Other applications"
    ]
   ]
  }
