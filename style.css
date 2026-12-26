@@ -101,3 +101,16 @@ main a:not(.icon) { text-decoration:underline; text-underline-offset:3px; }
 .button { display:inline-block; background:var(--blue); color:#fff; padding:12px 22px; border-radius:10px; font-weight:600; min-height:44px; }
 main a.button { text-decoration:none; color:#fff; }
 .button:hover { background:var(--red); color:#fff; text-decoration:none; }
+
+/* CV page: follows the layout of the Word CV */
+.cv-actions { margin:0 0 16px; }
+.cv { font-family:"Times New Roman",Times,"Liberation Serif",serif; font-size:1.02rem; line-height:1.5; background:#fff; border:1px solid var(--line); border-radius:10px; padding:28px 34px; box-shadow:0 6px 20px rgba(30,45,107,.08); }
+.cv h1 { font-family:inherit; font-size:1.25rem; color:var(--ink); margin:0 0 .5rem; }
+.cv h2 { font-family:inherit; font-size:1.25rem; color:#1f4e79; border:0; padding:0; margin:1.4rem 0 .4rem; }
+.cv p { margin:.45rem 0; text-align:justify; }
+.cv ul { margin:.35rem 0 .6rem; padding-left:1.4rem; }
+.cv li { margin:.3rem 0; text-align:justify; }
+.cv-rule { border:0; border-top:2px solid var(--ink); margin:.8rem 0 0; }
+.cv-note { font-size:.95rem; color:var(--muted); text-align:left !important; }
+.cv a { text-decoration:underline; }
+@media (max-width:720px) { .cv { padding:18px 16px; font-size:1rem; } .cv p, .cv li { text-align:left; } }
