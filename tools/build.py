@@ -154,7 +154,7 @@ def build_projects(pubs, projects):
         out.append("    " + "\n    ".join(f"<p>{esc(s)}</p>" for s in pr["summary"]))
         if pr.get("code"):
             out.append('    <p class="code-links">' + " ".join(
-                f'<a class="pill" href="{html.escape(c["url"])}">{esc(c["label"])}</a>' for c in pr["code"]) + "</p>")
+                (f'<a class="pill pill-brand" href="{html.escape(c["url"])}"><img src="{html.escape(c["icon"])}" alt="" width="28" height="28">{esc(c["label"])}</a>' if c.get("icon") else f'<a class="pill" href="{html.escape(c["url"])}">{esc(c["label"])}</a>') for c in pr["code"]) + "</p>")
         out.append("    <h3>Publications</h3>")
         groups = {}
         for item in pr["papers"]:

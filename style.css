@@ -169,3 +169,6 @@ details.abstract summary:hover { background:var(--red); }
 .cit-chart svg { width:100%; max-width:640px; height:auto; display:block; }
 .cit-chart { color:var(--muted); }
 @media (max-width:720px){ .fig img { height:auto; max-height:260px; } }
+
+.pill-brand { display:inline-flex; align-items:center; gap:.55rem; padding:.35rem .9rem .35rem .45rem; font-weight:600; }
+.pill-brand img { border-radius:7px; display:block; }
