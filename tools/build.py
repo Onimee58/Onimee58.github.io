@@ -113,8 +113,12 @@ def build_publications(pubs, projects):
     has_abs = any(p.get("abstract", "").strip() for p in pubs)
     if has_abs:
         out.append('  <p><button class="button button-small" id="expand-all" type="button" aria-pressed="false">Expand all abstracts</button></p>')
-    out.append('  <p class="meta">Also on <a href="https://scholar.google.com/citations?user=BhVJmUcAAAAJ&amp;hl=en">Google Scholar</a>. '
-               'Papers are grouped into research areas on the <a href="projects.html">Projects</a> page.</p>')
+    out.append('  <section class="scholar" id="citations" aria-labelledby="cit-h">\n'
+               '    <h2 id="cit-h">Citations</h2>\n'
+               '    <div class="cit-stats" id="cit-stats"></div>\n'
+               '    <div id="cit-chart" class="cit-chart" role="img" aria-label="Bar chart of citations per year from Google Scholar"></div>\n'
+               '    <p class="meta" id="cit-note">Source: <a href="https://scholar.google.com/citations?user=BhVJmUcAAAAJ&amp;hl=en">Google Scholar</a>'
+               '<span id="cit-updated"></span></p>\n  </section>')
     for typ, heading in sections:
         items = [p for p in pubs if p["type"] == typ]
         out.append(f"\n  <h2>{heading}</h2>\n  <ol class=\"pubs\">")
@@ -141,8 +145,6 @@ def build_projects(pubs, projects):
     by_id = {p["id"]: p for p in pubs}
     toc = "".join(f'<li><a href="#{pr["id"]}">{esc(pr["title"])}</a></li>' for pr in projects)
     out = ['  <h1>Projects</h1>',
-           '  <p class="subtitle">Research grouped by theme. Each project lists its papers; the full list with abstracts is on the '
-           '<a href="publications.html">Publications</a> page.</p>',
            f'  <ul class="toc">{toc}</ul>']
     for pr in projects:
         out.append(f'\n  <section class="project" id="{pr["id"]}">\n    <h2>{esc(pr["title"])}</h2>')

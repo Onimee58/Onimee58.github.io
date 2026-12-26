@@ -151,7 +151,7 @@
     "url": "https://doi.org/10.1145/3797248.3816063"
    }
   ],
-  "abstract": ""
+  "abstract": "Data tampering detection in physiological signals is critical for ensuring the reliability of digital biomarker systems. It is more important in healthcare applications where corrupted labels or adversarial manipulation can compromise model integrity. Quantum machine learning (QML) offers a promising approach for modeling high-dimensional physiological data through expressive Hilbert space representations. Even with this capability, the scalability remains constrained by qubit resources and the exponential cost of classical simulation. This work presents a scalability analysis of quantum support vector machines (QSVMs) for detecting label-flipping attacks across three physiological datasets under varying qubit counts and encoding strategies. We analyze their impact on detection accuracy, stability, and domain-dependent performance. Experiments are conducted on high-performance computing (HPC) infrastructure using NVIDIA CUDA-Q to simulate higher-qubit configurations. Results demonstrate that increasing Hilbert space dimensionality does not yield uniform improvements. The scalability behavior varies significantly across datasets. These findings highlight that effective scalability in QML for tampering detection depends more on encoding design and data features than on qubit count alone."
  },
  {
   "id": "glsvlsi2026-workforce",

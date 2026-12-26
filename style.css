@@ -152,3 +152,12 @@ details.abstract summary:hover { background:var(--red); }
 .abstract-text { background:var(--bg); border-left:4px solid var(--blue); border-radius:6px; padding:8px 14px; margin-top:8px; font-size:.95rem; }
 .abstract-text p { margin:.4rem 0; }
 .button-small { padding:6px 16px; min-height:36px; border:0; cursor:pointer; font:inherit; font-size:.9rem; }
+
+/* citations */
+.scholar { margin:0 0 2rem; padding:1.1rem 1.3rem; background:#fff; border:1px solid #dfe3f3; border-radius:12px; }
+.scholar h2 { margin-top:0; }
+.cit-stats { display:flex; flex-wrap:wrap; gap:.6rem 1.6rem; margin:0 0 .6rem; }
+.cit-stat strong { display:block; font-size:1.5rem; color:#1f2a5c; line-height:1.1; }
+.cit-stat span { color:var(--muted); font-size:.9rem; }
+.cit-chart svg { width:100%; max-width:640px; height:auto; display:block; }
+.cit-chart { color:var(--muted); }
