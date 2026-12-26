@@ -182,3 +182,6 @@ details.abstract summary:hover { background:var(--red); }
 .org-logo.nologo { background:#eef1fb; }
 .org-logo.nologo .mono { display:block; font-weight:700; font-size:.95rem; color:#1f2a5c; letter-spacing:.02em; }
 @media (max-width:480px){ .org-card { gap:.75rem; } .org-logo { flex-basis:52px; width:52px; height:52px; } }
+
+a.org-logo { text-decoration:none; transition:box-shadow .15s, border-color .15s; }
+a.org-logo:hover { border-color:#354ca1; box-shadow:0 2px 8px rgba(53,76,161,.25); }
