@@ -1,0 +1,183 @@
+[
+ {
+  "id": "stress-older-adults",
+  "title": "Stress Detection in Older Adults",
+  "tags": [
+   "Wearable sensing",
+   "Salivary cortisol",
+   "Context-aware ML",
+   "RNN/LSTM",
+   "Quantum hybrid SVM"
+  ],
+  "summary": [
+   "Stress raises the risk of cognitive decline and lowers quality of life in older adults. This project builds models that detect stress from wearable sensor data, using salivary cortisol collected under a standardized stress protocol as the biomarker.",
+   "The work moves from context-aware classical machine learning and RNN/LSTM models for time-series prediction to quantum hybrid support vector machines that treat stress detection as an anomaly detection problem."
+  ],
+  "figures": [],
+  "code": [],
+  "papers": [
+   "information2024",
+   "cem2024",
+   "icce2025",
+   "isvlsi2024-stress",
+   "glsvlsi2023",
+   "qcuf2024",
+   "mhsrs2024"
+  ]
+ },
+ {
+  "id": "emotion-older-adults",
+  "title": "Emotion Detection in Older Adults",
+  "tags": [
+   "Wearables",
+   "Physiological signals",
+   "Privacy-preserving",
+   "Quantum kernels",
+   "Edge"
+  ],
+  "summary": [
+   "Facial expressions are the usual reference for emotion detection, but cameras raise privacy and practicality concerns, especially in hospitals and assisted living. This project asks how well emotions can be recognized from wearable physiological signals alone.",
+   "It compares classical machine learning with hybrid quantum kernel models, and studies how those quantum models scale for stress and emotion detection."
+  ],
+  "figures": [],
+  "code": [],
+  "papers": [
+   "isvlsi2025",
+   "glsvlsi2025",
+   "aaic2025",
+   "glsvlsi2026-scalability"
+  ]
+ },
+ {
+  "id": "dementia-sensing",
+  "title": "Dementia and Alzheimer's Behavioral Sensing",
+  "tags": [
+   "ADRD",
+   "Wearables",
+   "Clinical trial",
+   "Agitation detection",
+   "Caregiver dyads"
+  ],
+  "summary": [
+   "Wearable sensing for people living with Alzheimer's disease and related dementias, developed with clinical collaborators. The work covers remote biometric data collection in a rural randomized controlled trial with dementia dyads, stress responses during functional tasks, and quantum support vector machines for agitation detection."
+  ],
+  "figures": [],
+  "code": [],
+  "papers": [
+   "dcas2026",
+   "ccts2025",
+   "aoa2025",
+   "aaic2024",
+   "ccts2024"
+  ]
+ },
+ {
+  "id": "qml-security",
+  "title": "Quantum Machine Learning for Security",
+  "tags": [
+   "Anomaly detection",
+   "Cyber-physical systems",
+   "Industrial control systems",
+   "Data tampering",
+   "QSVM"
+  ],
+  "summary": [
+   "Quantum kernel methods can separate normal from anomalous behavior in high-dimensional sensor data. This project applies quantum hybrid support vector machines to anomaly detection in cyber-physical and industrial control system datasets, and compares them with classical kernels.",
+   "A second line of work tests how well quantum machine learning detects tampering with physiological data, covering both data poisoning and adversarial perturbation, and how that detection scales."
+  ],
+  "figures": [],
+  "code": [],
+  "papers": [
+   "isvlsi2024-cps",
+   "tetc2025",
+   "iscas2025",
+   "igsc2026"
+  ]
+ },
+ {
+  "id": "quantum-education",
+  "title": "Quantum Computing Education",
+  "tags": [
+   "Workforce development",
+   "Hands-on learning",
+   "QML",
+   "Security",
+   "Education software"
+  ],
+  "summary": [
+   "Hands-on education in quantum circuit design, optimization, quantum machine learning and security, together with QuantumScope, an educational desktop app for exploring quantum circuits."
+  ],
+  "figures": [],
+  "code": [
+   {
+    "label": "QuantumScope on GitHub",
+    "url": "https://github.com/Onimee58/QuantumScope"
+   }
+  ],
+  "papers": [
+   "glsvlsi2026-workforce"
+  ]
+ },
+ {
+  "id": "vision-deep-learning",
+  "title": "Computer Vision and Deep Learning for Applied Problems",
+  "tags": [
+   "Computer vision",
+   "Deep learning",
+   "Segmentation",
+   "Biomedical signals",
+   "Remote sensing"
+  ],
+  "summary": [
+   "Earlier work applying deep learning and computer vision to practical problems: license plate and vehicle detection in difficult conditions, biomedical signal and image classification, remote sensing and energy systems, and other applications such as lip-state detection and exam cheating detection."
+  ],
+  "figures": [],
+  "code": [],
+  "papers": [
+   [
+    "ccs2023",
+    "Vehicles and license plates"
+   ],
+   [
+    "array2022",
+    "Vehicles and license plates"
+   ],
+   [
+    "icece2020",
+    "Vehicles and license plates"
+   ],
+   [
+    "bspc2024",
+    "Biomedical signals and images"
+   ],
+   [
+    "asiancon2022",
+    "Biomedical signals and images"
+   ],
+   [
+    "tensymp2022",
+    "Biomedical signals and images"
+   ],
+   [
+    "energies2023",
+    "Remote sensing, solar and power systems"
+   ],
+   [
+    "icict4sd2021",
+    "Remote sensing, solar and power systems"
+   ],
+   [
+    "icaict2020",
+    "Remote sensing, solar and power systems"
+   ],
+   [
+    "iccit2022",
+    "Other applications"
+   ],
+   [
+    "ic4ir2021",
+    "Other applications"
+   ]
+  ]
+ }
+]

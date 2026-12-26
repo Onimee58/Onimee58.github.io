@@ -1,0 +1,653 @@
+[
+ {
+  "id": "tetc2025",
+  "type": "journal",
+  "authors": [
+   "T. Cultice",
+   "M. S. H. Onim",
+   "H. Thapliyal",
+   "A. Giani"
+  ],
+  "title": "Investigating Quantum-Hybrid Support Vector Machines for Anomaly Detection in Industrial Control Systems",
+  "venue": "<em>IEEE Trans. Emerg. Topics Comput.</em>, 2025, submitted.",
+  "short": "IEEE TETC (submitted), 2025",
+  "badge": null,
+  "links": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2506.17824"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "information2024",
+  "type": "journal",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Thapliyal",
+   "E. K. Rhodus"
+  ],
+  "title": "Utilizing Machine Learning for Context-Aware Digital Biomarker of Stress in Older Adults",
+  "venue": "<em>Information</em>, vol. 15, no. 5, Art. no. 274, 2024.",
+  "short": "Information, 2024",
+  "badge": null,
+  "links": [
+   {
+    "label": "MDPI",
+    "url": "https://www.mdpi.com/2078-2489/15/5/274"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "bspc2024",
+  "type": "journal",
+  "authors": [
+   "D. Chanda",
+   "M. S. H. Onim",
+   "H. Nyeem",
+   "T. B. Ovi",
+   "S. S. Naba"
+  ],
+  "title": "DCENSnet: A New Deep Convolutional Ensemble Network for Skin Cancer Classification",
+  "venue": "<em>Biomed. Signal Process. Control</em>, vol. 89, Art. no. 105757, 2024.",
+  "short": "Biomed. Signal Process. Control, 2024",
+  "badge": null,
+  "links": [
+   {
+    "label": "ScienceDirect",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1746809423011904"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "cem2024",
+  "type": "journal",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Thapliyal",
+   "E. K. Rhodus"
+  ],
+  "title": "A Review of Context-Aware Machine Learning for Stress Detection",
+  "venue": "<em>IEEE Consum. Electron. Mag.</em>, vol. 13, no. 4, pp. 10&ndash;16, Jul. 2024.",
+  "short": "IEEE Consum. Electron. Mag., 2024",
+  "badge": null,
+  "links": [
+   {
+    "label": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/document/10129806"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "ccs2023",
+  "type": "journal",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Nyeem",
+   "M. W. K. Arnob",
+   "A. D. Pooja"
+  ],
+  "title": "Unleashing the Power of Generative Adversarial Networks: A Novel Machine Learning Approach for Vehicle Detection and Localisation in the Dark",
+  "venue": "<em>Cogn. Comput. Syst.</em>, vol. 5, no. 3, pp. 169&ndash;180, 2023.",
+  "short": "Cogn. Comput. Syst., 2023",
+  "badge": null,
+  "links": [
+   {
+    "label": "Wiley",
+    "url": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/ccs2.12085"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "energies2023",
+  "type": "journal",
+  "authors": [
+   "M. S. H. Onim",
+   "Z. M. M. Sakif",
+   "A. Ahnaf",
+   "A. Kabir",
+   "A. K. Azad",
+   "A. M. T. Oo",
+   "R. Afreen",
+   "S. T. Hridy",
+   "M. Hossain",
+   "T. Jabid",
+   "M. S. Ali"
+  ],
+  "title": "SolNet: A Convolutional Neural Network for Detecting Dust on Solar Panels",
+  "venue": "<em>Energies</em>, vol. 16, no. 1, 2023.",
+  "short": "Energies, 2023",
+  "badge": null,
+  "links": [
+   {
+    "label": "MDPI",
+    "url": "https://www.mdpi.com/1996-1073/16/1/155"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "array2022",
+  "type": "journal",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Nyeem",
+   "K. Roy",
+   "M. Hasan",
+   "A. Ishmam",
+   "M. A. H. Akif",
+   "T. B. Ovi"
+  ],
+  "title": "BLPnet: A New DNN Model and Bengali OCR Engine for Automatic License Plate Recognition",
+  "venue": "<em>Array</em>, vol. 15, Art. no. 100244, 2022.",
+  "short": "Array, 2022",
+  "badge": null,
+  "links": [
+   {
+    "label": "ScienceDirect",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2590005622000789"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "igsc2026",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Thapliyal"
+  ],
+  "title": "Scalability Analysis of Quantum Machine Learning for Data Tampering Detection in Physiological Signals",
+  "venue": "in <em>Proc. 16th Int. Green Sustain. Comput. Conf. (IGSC)</em>, Canandaigua, NY, USA, Jun. 22&ndash;24, 2026.",
+  "short": "IGSC 2026",
+  "badge": null,
+  "links": [],
+  "abstract": ""
+ },
+ {
+  "id": "glsvlsi2026-workforce",
+  "type": "conference",
+  "authors": [
+   "H. Thapliyal",
+   "S. Bhowmik",
+   "R. Bajpai",
+   "M. S. H. Onim"
+  ],
+  "title": "Advancing Quantum Workforce Development Through Hands-on Education in Circuit Design, Optimization, QML, and Security",
+  "venue": "in <em>Proc. Great Lakes Symp. VLSI (GLSVLSI)</em>, Canandaigua, NY, USA, Jun. 22&ndash;24, 2026.",
+  "short": "GLSVLSI 2026",
+  "badge": null,
+  "links": [],
+  "abstract": ""
+ },
+ {
+  "id": "glsvlsi2026-scalability",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "T. S. Humble",
+   "H. Thapliyal"
+  ],
+  "title": "Scalability Analysis of Quantum Models for Stress and Emotion Detection",
+  "venue": "in <em>Proc. Great Lakes Symp. VLSI (GLSVLSI)</em>, Canandaigua, NY, USA, Jun. 22&ndash;24, 2026.",
+  "short": "GLSVLSI 2026",
+  "badge": null,
+  "links": [],
+  "abstract": ""
+ },
+ {
+  "id": "dcas2026",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Thapliyal"
+  ],
+  "title": "Quantum Support Vector Machines for Agitation Detection in People with Dementia",
+  "venue": "in <em>Proc. IEEE Dallas Circuits Syst. Conf. (DCAS)</em>, Dallas, TX, USA, Apr. 10&ndash;12, 2026.",
+  "short": "IEEE DCAS 2026",
+  "badge": null,
+  "links": [],
+  "abstract": ""
+ },
+ {
+  "id": "isvlsi2025",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "T. S. Humble",
+   "H. Thapliyal"
+  ],
+  "title": "Emotion Recognition in Older Adults with Quantum Machine Learning and Wearable Sensors",
+  "venue": "in <em>Proc. IEEE Comput. Soc. Annu. Symp. VLSI (ISVLSI)</em>, Kalamata, Greece, Jul. 6&ndash;9, 2025.",
+  "short": "IEEE ISVLSI 2025",
+  "badge": null,
+  "links": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2507.08175"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "glsvlsi2025",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Thapliyal"
+  ],
+  "title": "Emotion Detection in Older Adults Using Physiological Signals from Wearable Sensors",
+  "venue": "in <em>Proc. Great Lakes Symp. VLSI (GLSVLSI)</em>, New Orleans, LA, USA, Jun. 30&ndash;Jul. 2, 2025.",
+  "short": "GLSVLSI 2025",
+  "badge": null,
+  "links": [
+   {
+    "label": "ACM DOI",
+    "url": "https://doi.org/10.1145/3716368.3735280"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2507.08167"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "icce2025",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "T. S. Humble",
+   "H. Thapliyal"
+  ],
+  "title": "Quantum Hybrid Support Vector Machines for Stress Detection in Older Adults",
+  "venue": "in <em>Proc. IEEE 43rd Int. Conf. Consum. Electron. (ICCE)</em>, Las Vegas, NV, USA, 2025, pp. 1&ndash;4.",
+  "short": "IEEE ICCE 2025",
+  "badge": null,
+  "links": [
+   {
+    "label": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/document/10929873"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2501.04831"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "iscas2025",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Thapliyal"
+  ],
+  "title": "Detection of Physiological Data Tampering Attacks with Quantum Machine Learning",
+  "venue": "in <em>Proc. IEEE Int. Symp. Circuits Syst. (ISCAS)</em>, London, U.K., May 25&ndash;28, 2025.",
+  "short": "IEEE ISCAS 2025",
+  "badge": null,
+  "links": [
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2502.05966"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "isvlsi2024-cps",
+  "type": "conference",
+  "authors": [
+   "T. Cultice",
+   "M. S. H. Onim",
+   "A. Giani",
+   "H. Thapliyal"
+  ],
+  "title": "Anomaly Detection for Real-World Cyber-Physical Security Using Quantum Hybrid Support Vector Machine",
+  "venue": "in <em>Proc. IEEE Comput. Soc. Annu. Symp. VLSI (ISVLSI)</em>, Knoxville, TN, USA, Jul. 1&ndash;3, 2024.",
+  "short": "IEEE ISVLSI 2024",
+  "badge": "Best Paper Award",
+  "links": [
+   {
+    "label": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/document/10682748"
+   },
+   {
+    "label": "arXiv",
+    "url": "https://arxiv.org/abs/2409.04935"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "isvlsi2024-stress",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Thapliyal"
+  ],
+  "title": "Predicting Stress in Older Adults with RNN and LSTM from Time Series Sensor Data and Cortisol",
+  "venue": "in <em>Proc. IEEE Comput. Soc. Annu. Symp. VLSI (ISVLSI)</em>, Knoxville, TN, USA, Jul. 1&ndash;3, 2024.",
+  "short": "IEEE ISVLSI 2024",
+  "badge": null,
+  "links": [
+   {
+    "label": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/document/10682732"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "glsvlsi2023",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Thapliyal"
+  ],
+  "title": "CASD-OA: Context-Aware Stress Detection for Older Adults with Machine Learning and Cortisol Biomarker",
+  "venue": "in <em>Proc. Great Lakes Symp. VLSI (GLSVLSI)</em>, Knoxville, TN, USA, Jun. 5&ndash;7, 2023.",
+  "short": "GLSVLSI 2023",
+  "badge": null,
+  "links": [
+   {
+    "label": "ACM DL",
+    "url": "https://dl.acm.org/doi/abs/10.1145/3583781.3590218"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "iccit2022",
+  "type": "conference",
+  "authors": [
+   "M. A. H. Akif",
+   "K. Roy",
+   "N. Abdullah",
+   "N. Z. Priota",
+   "M. S. H. Onim"
+  ],
+  "title": "Performance Analysis of Machine Learning Models for Cheating Detection in Online Examinations",
+  "venue": "in <em>Proc. IEEE 25th Int. Conf. Comput. Inf. Technol. (ICCIT)</em>, Cox&rsquo;s Bazar, Bangladesh, 2022.",
+  "short": "IEEE ICCIT 2022",
+  "badge": null,
+  "links": [
+   {
+    "label": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/document/10055801"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "asiancon2022",
+  "type": "conference",
+  "authors": [
+   "M. W. Arnob",
+   "A. D. Pooja",
+   "M. S. H. Onim"
+  ],
+  "title": "A Combined PCA-MLP Network for Early Breast Cancer Detection",
+  "venue": "in <em>Proc. IEEE 2nd Asian Conf. Innov. Technol. (ASIANCON)</em>, Pune, India, Aug. 2022.",
+  "short": "IEEE ASIANCON 2022",
+  "badge": null,
+  "links": [
+   {
+    "label": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/document/9908954"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "tensymp2022",
+  "type": "conference",
+  "authors": [
+   "T. B. Ovi",
+   "S. S. Naba",
+   "D. Chanda",
+   "M. S. H. Onim"
+  ],
+  "title": "A Transfer-Learning Based Ensemble Architecture for ECG Signal Classification",
+  "venue": "in <em>Proc. IEEE Region 10 Symp. (TENSYMP)</em>, Mumbai, India, Jun. 2022.",
+  "short": "IEEE TENSYMP 2022",
+  "badge": null,
+  "links": [
+   {
+    "label": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/document/9864449"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "ic4ir2021",
+  "type": "conference",
+  "authors": [
+   "A. Ishmam",
+   "M. Hasan",
+   "M. S. H. Onim",
+   "K. Roy",
+   "M. A. H. Akif",
+   "H. Nyeem"
+  ],
+  "title": "Modelling Lips-State Detection Using CNN for Non-Verbal Communications",
+  "venue": "in <em>Proc. IEEE Int. Conf. 4th Ind. Revolution Beyond (IC4IR)</em>, Dhaka, Bangladesh, 2021.",
+  "short": "IEEE IC4IR 2021",
+  "badge": null,
+  "links": [
+   {
+    "label": "Springer",
+    "url": "https://link.springer.com/chapter/10.1007/978-981-19-2445-3_5"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "icict4sd2021",
+  "type": "conference",
+  "authors": [
+   "S. M. Hossain",
+   "M. S. H. Onim",
+   "S. Biswas",
+   "A. H. Chowdhury"
+  ],
+  "title": "Application of Machine Learning for Optimal Placement of Distributed Generation",
+  "venue": "in <em>Proc. IEEE Int. Conf. Inf. Commun. Technol. Sustain. Develop. (ICICT4SD)</em>, Dhaka, Bangladesh, 2021, pp. 231&ndash;234.",
+  "short": "IEEE ICICT4SD 2021",
+  "badge": null,
+  "links": [
+   {
+    "label": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/document/9396945"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "icece2020",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "M. I. Akash",
+   "M. Haque",
+   "R. I. Hafiz"
+  ],
+  "title": "Traffic Surveillance Using Vehicle License Plate Detection and Recognition in Bangladesh",
+  "venue": "in <em>Proc. IEEE Int. Conf. Elect. Comput. Eng. (ICECE)</em>, 2020, pp. 121&ndash;124.",
+  "short": "IEEE ICECE 2020",
+  "badge": null,
+  "links": [
+   {
+    "label": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/document/9393109"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "icaict2020",
+  "type": "conference",
+  "authors": [
+   "M. S. H. Onim",
+   "A. R. Ehtesham",
+   "A. Anbar",
+   "A. K. M. N. Islam",
+   "A. K. M. M. Rahman"
+  ],
+  "title": "LULC Classification by Semantic Segmentation of Satellite Images Using FastFCN",
+  "venue": "in <em>Proc. IEEE Int. Conf. Adv. Inf. Commun. Technol. (ICAICT)</em>, 2020, pp. 472&ndash;476.",
+  "short": "IEEE ICAICT 2020",
+  "badge": null,
+  "links": [
+   {
+    "label": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/document/9333522"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "aaic2025",
+  "type": "poster",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Thapliyal"
+  ],
+  "title": "Exploring the Feasibility of Wearable Sensors for Emotion Detection of Older Adults",
+  "venue": "presented at <em>Alzheimer&rsquo;s Assoc. Int. Conf. (AAIC)</em>, Toronto, Canada, Jul. 27&ndash;31, 2025.",
+  "short": "AAIC 2025, poster",
+  "badge": null,
+  "links": [
+   {
+    "label": "DOI",
+    "url": "https://doi.org/10.1002/alz70857_105823"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "ccts2025",
+  "type": "poster",
+  "authors": [
+   "B. G. Carter",
+   "M. S. H. Onim",
+   "N. Wolff",
+   "H. Thapliyal",
+   "E. K. Rhodus"
+  ],
+  "title": "Analyzing Stress Reactions in Community-Dwelling Individuals with Alzheimer's Disease and Associated Behavioral Symptoms",
+  "venue": "presented at <em>20th Annu. Spring Conf. UK Center Clin. Transl. Sci. (CCTS)</em>, 2025.",
+  "short": "UK CCTS 2025, poster",
+  "badge": null,
+  "links": [],
+  "abstract": ""
+ },
+ {
+  "id": "aoa2025",
+  "type": "poster",
+  "authors": [
+   "B. G. Carter",
+   "M. S. H. Onim",
+   "N. Wolff",
+   "H. Thapliyal",
+   "E. K. Rhodus"
+  ],
+  "title": "Assessment of Physiological and Observable Stress Responses During Functional Tasks in Community-Dwelling Individuals with Alzheimer's Disease and Associated Behavioral Symptoms",
+  "venue": "presented at <em>AOA Groves Memorial Student Research Symp.</em>, 2025.",
+  "short": "AOA Groves Symposium 2025, poster",
+  "badge": null,
+  "links": [],
+  "abstract": ""
+ },
+ {
+  "id": "qcuf2024",
+  "type": "poster",
+  "authors": [
+   "M. S. H. Onim",
+   "H. Thapliyal"
+  ],
+  "title": "Performance of Quantum Hybrid Support Vector Machine in Stress Detection",
+  "venue": "presented at <em>Quantum Comput. User Forum</em>, ORNL, Knoxville, TN, USA, Aug. 12&ndash;15, 2024.",
+  "short": "QCUF 2024, poster",
+  "badge": null,
+  "links": [
+   {
+    "label": "Abstract booklet",
+    "url": "https://www.olcf.ornl.gov/wp-content/uploads/2024-QCUF-Abstract-Booklet-FINAL-8.12.24.pdf"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "aaic2024",
+  "type": "poster",
+  "authors": [
+   "E. K. Rhodus",
+   "M. S. H. Onim",
+   "C. Roberts",
+   "S. Kumar",
+   "A. M. Burhan",
+   "H. Thapliyal"
+  ],
+  "title": "Utilization of Wearable Devices as Means for Remote Digital Biometric Data Collection in a Community-Based, Rural Randomized Controlled Trial Among Alzheimer's Disease Dyads",
+  "venue": "presented at <em>Alzheimer&rsquo;s Assoc. Int. Conf. (AAIC)</em>, 2024.",
+  "short": "AAIC 2024, poster",
+  "badge": null,
+  "links": [
+   {
+    "label": "Abstract",
+    "url": "https://alz.confex.com/alz/2024/meetingapp.cgi/Paper/90883"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "mhsrs2024",
+  "type": "poster",
+  "authors": [
+   "H. Thapliyal",
+   "M. S. H. Onim"
+  ],
+  "title": "Predicting Psychological and Physiological Stress with Biomarkers and Wearable Sensors",
+  "venue": "presented at <em>Mil. Health Syst. Res. Symp. (MHSRS)</em>, 2024.",
+  "short": "MHSRS 2024, poster",
+  "badge": null,
+  "links": [
+   {
+    "label": "Abstract",
+    "url": "https://mhsrs.health.mil/submissions/Abstracts/Print.aspx?AID=11958"
+   }
+  ],
+  "abstract": ""
+ },
+ {
+  "id": "ccts2024",
+  "type": "poster",
+  "authors": [
+   "C. Roberts",
+   "M. S. H. Onim",
+   "S. Kumar",
+   "A. M. Burhan",
+   "H. Thapliyal",
+   "E. K. Rhodus"
+  ],
+  "title": "Implementation of RCT Intervention with Wearable Digital Biometric Collection in Rural Community-Residing Dementia Dyads",
+  "venue": "presented at <em>19th Annu. Spring Conf. UK Center Clin. Transl. Sci. (CCTS)</em>, 2024.",
+  "short": "UK CCTS 2024, poster",
+  "badge": null,
+  "links": [
+   {
+    "label": "Abstract",
+    "url": "https://www.ccts.uky.edu/sites/default/files/2024-04/Abstract%20Book%20Final.pdf"
+   }
+  ],
+  "abstract": ""
+ }
+]
