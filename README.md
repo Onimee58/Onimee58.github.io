@@ -6,10 +6,10 @@ Static site for GitHub Pages (no build step).
 - `index.html` About me
 - `news.html`, `academics.html`, `experience.html`, `publications.html`
 - `style.css` shared styling (accent colour is `--accent` at the top)
-- `images/profile.jpg` put your photo here (square crops look best)
+- `images/dp_web.png` put your photo here (square crops look best)
 - `files/` optional place for PDFs
 
-Search every page for `TODO` and replace the placeholders before publishing.
+Paper titles on publications.html are short descriptions; replace them with the exact published titles.
 
 ## Publish
 From inside this folder:
