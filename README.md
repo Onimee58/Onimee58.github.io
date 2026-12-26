@@ -29,3 +29,12 @@ Site: https://onimee58.github.io
 python3 -m http.server 8000
 ```
 Open http://localhost:8000
+
+## Photo
+`images/dp_web.png` is used as is. To make a smaller copy that browsers load first, run this once from the site folder (needs ImageMagick; on Ubuntu: `sudo apt install imagemagick webp`):
+
+```bash
+convert images/dp_web.png -resize 600x600^ -gravity center -extent 600x600 -strip -quality 82 images/dp_web.webp
+ls -lh images/
+```
+If the .webp is smaller than the original PNG, commit it. The page falls back to the PNG when no .webp exists.
