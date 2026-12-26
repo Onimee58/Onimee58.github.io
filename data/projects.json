@@ -64,6 +64,7 @@
   "figures": [],
   "code": [],
   "papers": [
+   "aaic2026",
    "dcas2026",
    "ccts2025",
    "aoa2025",
@@ -89,7 +90,6 @@
   "code": [],
   "papers": [
    "isvlsi2024-cps",
-   "tetc2025",
    "iscas2025",
    "igsc2026"
   ]

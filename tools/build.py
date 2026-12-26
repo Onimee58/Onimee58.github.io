@@ -119,7 +119,7 @@ def build_publications(pubs, projects):
         items = [p for p in pubs if p["type"] == typ]
         out.append(f"\n  <h2>{heading}</h2>\n  <ol class=\"pubs\">")
         for i, p in enumerate(items):
-            out.append("  " + pub_entry(p, len(items) - i, project_of))
+            out.append("  " + pub_entry(p, i + 1, project_of))
         out.append("  </ol>")
     out.append('\n  <h2>Paper Presentation Videos</h2>\n  <div class="videos">')
     for i, v in enumerate(["ekZh7i6Qies", "7rpwh_0b8y0", "PPycQsRAIk8", "9j9ERmzA7_k", "YD3Q5JSs-Vo", "rWxaiOhx8mQ"], 1):
