@@ -1,0 +1,27 @@
+:root { --accent:#c8102e; --ink:#1f2933; --muted:#616e7c; --bg:#ffffff; --card:#f5f7fa; --line:#e4e7eb; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; }
+header { border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:5; }
+nav { max-width:960px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; gap:6px 22px; align-items:center; }
+nav .brand { font-weight:700; margin-right:auto; color:var(--ink); }
+nav a.nav { color:var(--muted); font-weight:500; padding:4px 0; border-bottom:2px solid transparent; }
+nav a.nav.active, nav a.nav:hover { color:var(--ink); border-bottom-color:var(--accent); text-decoration:none; }
+main { max-width:960px; margin:0 auto; padding:32px 20px 60px; }
+h1 { font-size:2rem; margin:0 0 4px; }
+h2 { font-size:1.3rem; margin:2rem 0 .6rem; padding-bottom:6px; border-bottom:1px solid var(--line); }
+.subtitle { color:var(--muted); margin:0 0 1rem; }
+.hero { display:flex; gap:28px; align-items:flex-start; flex-wrap:wrap; }
+.hero img { width:200px; height:200px; object-fit:cover; border-radius:50%; border:1px solid var(--line); }
+.hero .text { flex:1; min-width:260px; }
+.tags { display:flex; flex-wrap:wrap; gap:8px; padding:0; list-style:none; }
+.tags li { background:var(--card); border:1px solid var(--line); border-radius:999px; padding:4px 12px; font-size:.9rem; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 18px; margin:10px 0; }
+.card h3 { margin:0 0 2px; font-size:1.05rem; }
+.meta { color:var(--muted); font-size:.9rem; margin:0; }
+.news li { margin:8px 0; }
+.date { color:var(--muted); font-variant-numeric:tabular-nums; margin-right:8px; }
+.todo { background:#fff8e1; border:1px dashed #e0b100; padding:10px 14px; border-radius:8px; font-size:.9rem; }
+footer { border-top:1px solid var(--line); color:var(--muted); text-align:center; padding:20px; font-size:.85rem; }
+@media (max-width:600px){ .hero{justify-content:center; text-align:center;} nav .brand{width:100%;} }
