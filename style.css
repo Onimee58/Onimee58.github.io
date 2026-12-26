@@ -172,3 +172,13 @@ details.abstract summary:hover { background:var(--red); }
 
 .pill-brand { display:inline-flex; align-items:center; gap:.55rem; padding:.35rem .9rem .35rem .45rem; font-weight:600; }
 .pill-brand img { border-radius:7px; display:block; }
+
+/* organisation logos */
+.org-card { display:flex; gap:1rem; align-items:flex-start; }
+.org-body { flex:1; min-width:0; }
+.org-logo { flex:0 0 64px; width:64px; height:64px; border-radius:12px; background:#fff; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.org-logo img { width:100%; height:100%; object-fit:contain; padding:6px; display:block; }
+.org-logo .mono { display:none; }
+.org-logo.nologo { background:#eef1fb; }
+.org-logo.nologo .mono { display:block; font-weight:700; font-size:.95rem; color:#1f2a5c; letter-spacing:.02em; }
+@media (max-width:480px){ .org-card { gap:.75rem; } .org-logo { flex-basis:52px; width:52px; height:52px; } }
