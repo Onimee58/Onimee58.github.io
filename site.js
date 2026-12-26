@@ -1,6 +1,7 @@
 (function () {
   var btn = document.querySelector('.menu-btn');
   var nav = document.querySelector('nav');
+  if (nav) nav.id = 'site-links';
   if (!btn || !nav) return;
   btn.addEventListener('click', function () {
     var open = nav.classList.toggle('open');

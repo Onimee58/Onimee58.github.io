@@ -36,17 +36,18 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <header><nav>
   <a class="brand" href="index.html">Md. Saif Hassan Onim</a>
-  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
-  <a class="nav active" href="index.html">About me</a>
+  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-links">Menu</button>
+  <a class="nav active" aria-current="page" href="index.html">About me</a>
   <a class="nav" href="news.html">News</a>
   <a class="nav" href="academics.html">Academics</a>
   <a class="nav" href="experience.html">Professional Experience</a>
   <a class="nav" href="publications.html">Projects &amp; Publications</a>
 </nav></header>
 
-<main>
+<main id="main" tabindex="-1">
   <div class="hero">
     <picture><source srcset="images/dp_web.webp" type="image/webp"><img src="images/dp_web.png" alt="Photo of Md. Saif Hassan Onim" width="190" height="190" decoding="async" onerror="this.style.display=\'none\'"></picture>
     <div class="text">

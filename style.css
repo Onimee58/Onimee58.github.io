@@ -87,3 +87,13 @@ footer { background:var(--blue-dark); color:#cdd6f6; text-align:center; padding:
 .awards .date { flex:0 0 120px; }
 .badge { display:inline-block; background:var(--red); color:#fff; font-size:.75rem; font-weight:600; border-radius:999px; padding:1px 10px; margin-left:4px; vertical-align:middle; }
 @media (max-width:720px){ .hero .icons { justify-content:center; } .awards li { flex-direction:column; gap:0; } .awards .date { flex-basis:auto; } }
+
+/* accessibility */
+.skip-link { position:absolute; left:-999px; top:8px; background:#fff; color:var(--blue-dark); padding:10px 16px; border-radius:8px; z-index:100; font-weight:600; }
+.skip-link:focus { left:8px; }
+:focus-visible { outline:3px solid var(--red); outline-offset:3px; border-radius:4px; }
+header :focus-visible { outline-color:#fff; }
+main:focus { outline:none; }
+main a:not(.icon) { text-decoration:underline; text-underline-offset:3px; }
+.menu-btn { min-height:44px; }
+@media (prefers-reduced-motion:reduce) { .icon, .icon:hover { transition:none; transform:none; } * { scroll-behavior:auto !important; } }
