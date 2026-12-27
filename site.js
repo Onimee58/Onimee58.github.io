@@ -121,7 +121,12 @@
   if (!foot) return;
   var tz = '';
   try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-  var place = tz.indexOf('/') > -1 ? tz.split('/').pop().replace(/_/g, ' ') : '';
+  var parts = tz.split('/'), place = '';
+  if (parts.length > 1) {
+    place = parts[parts.length - 1];
+    if (parts.length > 2 && parts[1] === 'North_Dakota') place = 'North Dakota';
+    place = place.replace(/_/g, ' ');
+  }
   var d = document.createElement('details');
   d.className = 'visits';
   d.innerHTML = '<summary><span>Visitors: <strong id="v-count">...</strong></span>' + (place ? '<span>Your area: ' + place + '</span>' : '') + '</summary>' +
