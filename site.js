@@ -130,12 +130,12 @@
   var d = document.createElement('details');
   d.className = 'visits';
   d.innerHTML = '<summary><span>Visitors: <strong id="v-count">...</strong></span>' + (place ? '<span>Your area: ' + place + '</span>' : '') + '</summary>' +
-    '<div class="v-more"><p>Unique visitors so far: <strong id="v-count2">...</strong></p>' +
+    '<div class="v-more"><p>Home page visits so far: <strong id="v-count2">...</strong></p>' +
     (tz ? '<p>Your time zone: ' + tz + ' (read in your browser, not sent anywhere).</p>' : '') +
     '<p><a href="' + host + '" target="_blank" rel="noopener noreferrer">See visitor countries and trends (opens in a new tab)</a></p>' +
     '<p>Counted with GoatCounter. No cookies and no personal data are stored.</p></div>';
   foot.insertBefore(d, foot.firstChild);
-  fetch(host + '/counter/TOTAL.json?t=' + Math.floor(Date.now() / 1800000), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+  fetch(host + '/counter//.json?t=' + Math.floor(Date.now() / 1800000), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
     document.getElementById('v-count').textContent = j.count;
     document.getElementById('v-count2').textContent = j.count;
   }).catch(function () {
