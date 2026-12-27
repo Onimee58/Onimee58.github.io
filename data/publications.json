@@ -166,7 +166,12 @@
   "venue": "in <em>Proc. Great Lakes Symp. VLSI (GLSVLSI)</em>, Canandaigua, NY, USA, Jun. 22&ndash;24, 2026.",
   "short": "GLSVLSI 2026",
   "badge": null,
-  "links": [],
+  "links": [
+   {
+    "label": "ACM DOI",
+    "url": "https://doi.org/10.1145/3787109.3816050"
+   }
+  ],
   "abstract": "This educational paper presents a modular workshop framework for teaching quantum programming and hardware-oriented reasoning within microelectronics education. The framework integrates five connected instructional elements. They are Qiskit foundations laboratory on gates, measurement, and Bell-state entanglement; a noise-aware quantum arithmetic module featuring GHZ circuits, ripple-carry addition, and quantum carry-lookahead addition; a structured adder-analysis exercise focused on depth, ancilla, and reversible cleanup; a capstone project on noise-resilient and security-aware 4-bit quantum adders; and a bridge from classical machine learning workflows to quantum machine learning. The paper redefines these activities explicitly as learning modules with student learning outcomes, module learning outcomes, assessment options, and discussion prompts. The resulting sequence helps learners bridge from syntax and circuit building to architecture-level trade-offs, noise interpretation, approximate design, and research-oriented thinking, all of which are well-suited for the quantum workforce."
  },
  {
@@ -674,5 +679,28 @@
    }
   ],
   "abstract": ""
+ },
+ {
+  "id": "traffic2023",
+  "type": "preprint",
+  "authors": [
+   "F. F. Riya",
+   "S. Hoque",
+   "M. S. H. Onim",
+   "E. Michaud",
+   "E. Begoli",
+   "J. S. Sun"
+  ],
+  "title": "Effects of Real-Life Traffic Sign Alteration on YOLOv7 - an Object Recognition Model",
+  "venue": "arXiv preprint arXiv:2305.05499, 2023.",
+  "short": "arXiv, 2023",
+  "badge": null,
+  "links": [
+   {
+    "label": "arXiv",
+    "url": "https://doi.org/10.48550/arXiv.2305.05499"
+   }
+  ],
+  "abstract": "The widespread adoption of Image Processing has propelled Object Recognition (OR) models into essential roles across various applications, demonstrating the power of AI and enabling crucial services. Among the applications, traffic sign recognition stands out as a popular research topic, given its critical significance in the development of autonomous vehicles. Despite their significance, real-world challenges, such as alterations to traffic signs, can negatively impact the performance of OR models. This study investigates the influence of altered traffic signs on the accuracy and effectiveness of object recognition, employing a publicly available dataset to introduce alterations in shape, color, content, visibility, angles and background. Focusing on the YOLOv7 (You Only Look Once) model, the study demonstrates a notable decline in detection and classification accuracy when confronted with traffic signs in unusual conditions including the altered traffic signs. Notably, the alterations explored in this study are benign examples and do not involve algorithms used for generating adversarial machine learning samples. This study highlights the significance of enhancing the robustness of object detection models in real-life scenarios and the need for further investigation in this area to improve their accuracy and reliability."
  }
 ]

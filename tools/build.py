@@ -43,6 +43,7 @@ def page(filename, title, desc, body):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t}</title>
 <meta name="theme-color" content="#354ca1">
+<script>try{{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{url}">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -51,8 +52,11 @@ def page(filename, title, desc, body):
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}images/dp_web.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{BASE}images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Md. Saif Hassan Onim, PhD. Postdoctoral Fellow, Southern Methodist University">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -89,17 +93,21 @@ def load(name):
 
 # ---------------------------------------------------------------- publications
 def pub_entry(p, n, project_of):
-    links = "".join(f'<a class="pill" href="{html.escape(l["url"])}">{esc(l["label"])}</a>' for l in p["links"])
+    poster = p["type"] == "poster"
+    links = "" if poster else "".join(f'<a class="pill" href="{html.escape(l["url"])}">{esc(l["label"])}</a>' for l in p["links"])
     badge = f' <span class="badge">{esc(p["badge"])}</span>' if p.get("badge") else ""
-    proj = project_of.get(p["id"])
+    proj = None if poster else project_of.get(p["id"])
     proj_html = f'<a class="pill pill-project" href="projects.html#{proj[0]}">{esc(proj[1])}</a>' if proj else ""
     abstract = ""
-    if p.get("abstract", "").strip():
+    if not poster and p.get("abstract", "").strip():
         paras = "".join(f"<p>{esc(x)}</p>" for x in p["abstract"].strip().split("\n\n"))
         abstract = f'<details class="abstract"><summary>Abstract</summary><div class="abstract-text">{paras}</div></details>'
-    return (f'<li id="{p["id"]}"><span class="n">[{n}]</span><div class="body">'
-            f'<div class="cite">{authors_html(p["authors"])}, &ldquo;{esc(p["title"])},&rdquo; {p["venue"]}{badge}</div>'
-            f'<div class="pub-actions">{links}{proj_html}</div>{abstract}</div></li>')
+    year = p["short"][-4:] if p["short"][-4:].isdigit() else (p["short"].split(", ")[0][-4:])
+    pj = project_of.get(p["id"])
+    pid = pj[0] if pj else ""
+    return (f'<li id="{p["id"]}" data-year="{year}" data-type="{p["type"]}" data-project="{pid}"><span class="n">[{n}]</span><div class="body">'
+            f'<div class="cite">{authors_html(p["authors"])}, &ldquo;{esc(p["title"])},&rdquo; {p["venue"]}{badge}</div>' +
+            (f'<div class="pub-actions">{links}{proj_html}</div>' if (links or proj_html) else "") + f'{abstract}</div></li>')
 
 
 def build_publications(pubs, projects):
@@ -108,7 +116,7 @@ def build_publications(pubs, projects):
         for item in pr["papers"]:
             pid = item if isinstance(item, str) else item[0]
             project_of[pid] = (pr["id"], pr["title"])
-    sections = [("journal", "Journal Articles"), ("conference", "Conference Papers"), ("poster", "Poster Presentations")]
+    sections = [("journal", "Journal Articles"), ("conference", "Conference Papers"), ("preprint", "Preprints"), ("poster", "Poster Presentations")]
     out = ["  <h1>Publications</h1>"]
     has_abs = any(p.get("abstract", "").strip() for p in pubs)
     if has_abs:
@@ -119,6 +127,17 @@ def build_publications(pubs, projects):
                '    <div id="cit-chart" class="cit-chart" role="img" aria-label="Bar chart of citations per year from Google Scholar"></div>\n'
                '    <p class="meta" id="cit-note">Source: <a href="https://scholar.google.com/citations?user=BhVJmUcAAAAJ&amp;hl=en">Google Scholar</a>'
                '<span id="cit-updated"></span></p>\n  </section>')
+    years = sorted({(p["short"][-4:] if p["short"][-4:].isdigit() else p["short"].split(", ")[0][-4:]) for p in pubs}, reverse=True)
+    yopts = "".join(f'<option value="{y}">{y}</option>' for y in years)
+    popts = "".join(f'<option value="{pr["id"]}">{esc(pr["title"])}</option>' for pr in projects)
+    out.append('  <form class="filters" role="search" aria-label="Filter publications" onsubmit="return false">\n'
+               '    <label class="f-q">Search<input type="search" id="f-q" placeholder="Title, author, venue or keyword" autocomplete="off"></label>\n'
+               f'    <label>Year<select id="f-year"><option value="">All</option>{yopts}</select></label>\n'
+               '    <label>Type<select id="f-type"><option value="">All</option><option value="journal">Journal</option>'
+               '<option value="conference">Conference</option><option value="preprint">Preprint</option><option value="poster">Poster</option></select></label>\n'
+               f'    <label>Project<select id="f-proj"><option value="">All</option>{popts}</select></label>\n'
+               '    <button type="button" class="button button-small" id="f-reset">Reset</button>\n'
+               '    <p class="meta" id="f-count" aria-live="polite"></p>\n  </form>')
     for typ, heading in sections:
         items = [p for p in pubs if p["type"] == typ]
         out.append(f"\n  <h2>{heading}</h2>\n  <ol class=\"pubs\">")

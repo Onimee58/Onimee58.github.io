@@ -234,7 +234,7 @@
    "Remote sensing"
   ],
   "summary": [
-   "Earlier work applying deep learning and computer vision to practical problems. In transportation, a GAN-based model improves vehicle detection in extremely dark images by 10% to 50%, BLPnet recognizes Bengali license plate characters with 95% accuracy, and a YOLOv4 system detects Bangladeshi plates at 90.5% mAP.",
+   "Earlier work applying deep learning and computer vision to practical problems. In transportation, a GAN-based model improves vehicle detection in extremely dark images by 10% to 50%, BLPnet recognizes Bengali license plate characters with 95% accuracy, and a YOLOv4 system detects Bangladeshi plates at 90.5% mAP. A benign-alteration study of YOLOv7 shows how traffic sign recognition degrades under changes in color, shape, placement and snow cover.",
    "In health, the DCENSnet ensemble reaches 99.5% accuracy on skin lesion classification, and ensemble and MLP models classify ECG signals and early breast cancer. In energy and remote sensing, SolNet detects dust on solar panels with 98.2% accuracy, KNN regression supports the placement of distributed generation, and FastFCN segments satellite images for land use classification."
   ],
   "figures": [
@@ -267,15 +267,19 @@
   "papers": [
    [
     "ccs2023",
-    "Vehicles and license plates"
+    "Vehicles, license plates and traffic signs"
    ],
    [
     "array2022",
-    "Vehicles and license plates"
+    "Vehicles, license plates and traffic signs"
    ],
    [
     "icece2020",
-    "Vehicles and license plates"
+    "Vehicles, license plates and traffic signs"
+   ],
+   [
+    "traffic2023",
+    "Vehicles, license plates and traffic signs"
    ],
    [
     "bspc2024",
