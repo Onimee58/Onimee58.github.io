@@ -185,3 +185,9 @@ details.abstract summary:hover { background:var(--red); }
 
 a.org-logo { text-decoration:none; transition:box-shadow .15s, border-color .15s; }
 a.org-logo:hover { border-color:#354ca1; box-shadow:0 2px 8px rgba(53,76,161,.25); }
+
+/* technical skill icons */
+.skill-list { list-style:none; margin:.5rem 0 0; padding:0; display:flex; flex-wrap:wrap; gap:8px 18px; }
+.skill { display:inline-flex; align-items:center; gap:7px; color:var(--muted,#444); }
+.skill-icon { width:20px; height:20px; flex:none; }
+@media (max-width:600px){ .skill-list{ gap:8px 14px; } }
