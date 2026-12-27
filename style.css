@@ -191,3 +191,8 @@ a.org-logo:hover { border-color:#354ca1; box-shadow:0 2px 8px rgba(53,76,161,.25
 .skill { display:inline-flex; align-items:center; gap:7px; color:var(--muted,#444); }
 .skill-icon { width:20px; height:20px; flex:none; }
 @media (max-width:600px){ .skill-list{ gap:8px 14px; } }
+
+/* hero download button */
+.hero-cta { margin-left:auto; align-self:center; }
+.hero-cta .button { display:inline-flex; align-items:center; gap:8px; white-space:nowrap; }
+@media (max-width:720px){ .hero-cta { margin:0 auto; } }

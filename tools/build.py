@@ -16,8 +16,8 @@ OWN = "M. S. H. Onim"
 
 NAV = [("index.html", "About me"), ("news.html", "News"), ("academics.html", "Academics"),
        ("experience.html", "Experience"), ("projects.html", "Projects"),
-       ("publications.html", "Publications"), ("cv.html", "CV")]
-STATIC_PAGES = ["index.html", "news.html", "academics.html", "experience.html", "cv.html"]
+       ("publications.html", "Publications")]
+STATIC_PAGES = ["index.html", "news.html", "academics.html", "experience.html"]
 esc = lambda s: html.escape(s, quote=False)
 
 
