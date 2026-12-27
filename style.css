@@ -262,3 +262,12 @@ a.org-logo:hover { border-color:#354ca1; box-shadow:0 2px 8px rgba(53,76,161,.25
 .filters .f-q { flex:2 1 260px; }
 .filters label:nth-of-type(4) { flex:1 1 220px; }
 .filters label:nth-of-type(4) select { width:100%; }
+
+/* lab logo in hero */
+.hero-cta { display:flex; flex-direction:column; align-items:center; gap:16px; }
+.lab-logo { display:block; border-radius:10px; padding:4px 6px; }
+.lab-logo img { display:block; width:190px; height:auto; }
+.lab-logo:hover { text-decoration:none; background:var(--tint); }
+:root[data-theme="dark"] .lab-logo, :root[data-theme="dark"] .lab-logo:hover { background:#fff; }
+@media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) .lab-logo, :root:not([data-theme="light"]) .lab-logo:hover { background:#fff; } }
+.hero .lab-logo img { width:190px; height:auto; border-radius:0; border:0; box-shadow:none; object-fit:contain; }
