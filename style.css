@@ -271,3 +271,15 @@ a.org-logo:hover { border-color:#354ca1; box-shadow:0 2px 8px rgba(53,76,161,.25
 :root[data-theme="dark"] .lab-logo, :root[data-theme="dark"] .lab-logo:hover { background:#fff; }
 @media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) .lab-logo, :root:not([data-theme="light"]) .lab-logo:hover { background:#fff; } }
 .hero .lab-logo img { width:190px; height:auto; border-radius:0; border:0; box-shadow:none; object-fit:contain; }
+
+/* large project logo beside the figure */
+.figs-n1.has-side { grid-template-columns:minmax(0,520px) minmax(0,1fr); align-items:center; }
+.fig-side { justify-self:center; display:flex; flex-direction:column; align-items:center; gap:12px; padding:8px; border-radius:24px; text-decoration:none; }
+.fig-side-name { font-size:1.45rem; font-weight:700; letter-spacing:.02em; color:var(--blue-dark); }
+.fig-side:hover { text-decoration:none; }
+.fig-side:hover .fig-side-name { color:var(--red); }
+.fig-side img { display:block; width:200px; height:200px; border-radius:22%; filter:drop-shadow(0 8px 18px rgba(20,30,70,.28)); }
+.fig-side:hover img { transform:translateY(-3px); transition:transform .2s; }
+@media (max-width:720px){ .figs-n1.has-side { grid-template-columns:minmax(0,1fr); } .fig-side img { width:128px; height:128px; } .fig-side-name { font-size:1.2rem; } }
+@media (prefers-reduced-motion:reduce){ .fig-side:hover img { transform:none; transition:none; } }
+main a.fig-side, main a.fig-side:hover { text-decoration:none; }

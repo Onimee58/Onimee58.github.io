@@ -169,7 +169,13 @@ def build_projects(pubs, projects):
         out.append(f'\n  <section class="project" id="{pr["id"]}">\n    <h2>{esc(pr["title"])}</h2>')
         out.append('    <ul class="tags">' + "".join(f"<li>{esc(t)}</li>" for t in pr["tags"]) + "</ul>")
         if pr.get("figures"):
-            out.append('    <div class="figs figs-n%d">' % min(len(pr["figures"]), 4) + "".join(figure_html(f) for f in pr["figures"]) + "</div>")
+            side = pr.get("figure_side")
+            side_html = ""
+            if side:
+                side_html = (f'<a class="fig-side" href="{html.escape(side["url"])}" target="_blank" rel="noopener noreferrer" aria-label="{html.escape(side["label"])} on GitHub (opens in a new tab)">'
+                             f'<img src="{html.escape(side["file"])}" alt="" width="200" height="200" loading="lazy"><span class="fig-side-name">{esc(side["label"])}</span></a>')
+            cls = "figs figs-n%d%s" % (min(len(pr["figures"]), 4), " has-side" if side else "")
+            out.append('    <div class="%s">' % cls + "".join(figure_html(f) for f in pr["figures"]) + side_html + "</div>")
         out.append("    " + "\n    ".join(f"<p>{esc(s)}</p>" for s in pr["summary"]))
         if pr.get("code"):
             out.append('    <p class="code-links">' + " ".join(
